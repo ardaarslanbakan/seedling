@@ -6,6 +6,15 @@
 
 A Memrise-style vocabulary app that runs in your browser. Import word lists from CSV files or Anki decks (or type them in), learn them with quick multiple-choice, tapping and typing tests, then review them on a spaced-repetition schedule.
 
+<p align="center">
+  <img src="docs/images/course.png" width="640" alt="A course page showing progress, the Learn, Review, Speed review and Difficult words buttons, and a list of levels">
+</p>
+
+<p align="center">
+  <img src="docs/images/question.png" height="270" alt="A multiple-choice question asking for the meaning of the Finnish word omena">
+  <img src="docs/images/phone-dark.png" height="270" alt="A typing question on a phone in dark mode, with buttons for special letters">
+</p>
+
 ## Run it
 
 Requires Node 16 or newer.
