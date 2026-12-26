@@ -1,5 +1,9 @@
 # Seedling
 
+<p align="center">
+  <img src="docs/images/logo-wide.svg" width="240" alt="Seedling">
+</p>
+
 A Memrise-style vocabulary app that runs in your browser. Import word lists from CSV files or Anki decks (or type them in), learn them with quick multiple-choice, tapping and typing tests, then review them on a spaced-repetition schedule.
 
 ## Run it

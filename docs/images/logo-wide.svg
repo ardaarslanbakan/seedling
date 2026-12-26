@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-labelledby="title desc">
+  <title id="title">Seedling</title>
+  <desc id="desc">A young plant with two leaves, followed by the name Seedling and the words Grow your vocabulary.</desc>
+  <rect width="900" height="200" rx="30" fill="#1f3d2b"/>
+  <g transform="translate(86 -12) scale(3.3)">
+    <path d="M32 52V30" stroke="#f6c453" stroke-width="5" stroke-linecap="round"/>
+    <path d="M32 32c0-10 8-16 18-16 0 10-8 16-18 16z" fill="#7bc47f"/>
+    <path d="M32 36c0-8-6-13-15-13 0 8 6 13 15 13z" fill="#a8dba8"/>
+  </g>
+  <g font-family="Nunito, 'Avenir Next', 'Segoe UI', system-ui, sans-serif">
+    <text x="330" y="98" fill="#fdf8e9" font-size="78" font-weight="800">Seedling</text>
+    <text x="334" y="158" fill="#a8dba8" font-size="34" font-weight="600">Grow your vocabulary</text>
+  </g>
+</svg>
