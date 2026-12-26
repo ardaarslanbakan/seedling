@@ -69,3 +69,7 @@ npx wrangler secret put SYNC_KEY --config wrangler.local.jsonc
 ## Your data
 
 Everything is stored in your browser (IndexedDB). Use **Back up progress** on the home screen now and then. The backup has courses and progress but not imported audio and images.
+
+## License
+
+[MIT](LICENSE)
