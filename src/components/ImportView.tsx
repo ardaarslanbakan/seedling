@@ -103,7 +103,7 @@ export default function ImportView() {
     <Page
       nav={
         <a className="btn ghost small" href={back}>
-          <Back /> {into ? into.name : 'Courses'}
+          <Back /> <span>{into ? into.name : 'Courses'}</span>
         </a>
       }
     >

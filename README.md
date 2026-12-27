@@ -7,12 +7,47 @@
 A Memrise-style vocabulary app that runs in your browser. Import word lists from CSV files or Anki decks (or type them in), learn them with quick multiple-choice, tapping and typing tests, then review them on a spaced-repetition schedule.
 
 <p align="center">
-  <img src="docs/images/course.png" width="640" alt="A course page showing progress, the Learn, Review, Speed review and Difficult words buttons, and a list of levels">
+  <img src="docs/images/games.png" width="640" alt="A course page showing progress, the Learn, Review, Speed review and Difficult words buttons, and the Games tab">
 </p>
 
 <p align="center">
   <img src="docs/images/question.png" height="270" alt="A multiple-choice question asking for the meaning of the Finnish word omena">
   <img src="docs/images/phone-dark.png" height="270" alt="A typing question on a phone in dark mode, with buttons for special letters">
+</p>
+
+## Features
+
+- **Learn and review** with multiple-choice, typing, tapping and listening tests on a spaced-repetition schedule
+- **Seven games** and a garden that grows with your vocabulary
+- **Import** CSV files, Anki decks and Memrise course downloads, including audio and progress
+- **Works offline** and installs on phones and computers
+- **Syncs** courses, progress and audio between your devices, through a server you host yourself
+- Points, a daily goal, a day streak, light and dark mode
+
+## Games
+
+<p align="center">
+  <img src="docs/images/leaves.png" height="380" alt="Falling leaves: words drift down on leaves while the player types their meanings">
+  <img src="docs/images/crossword.png" height="380" alt="A small crossword of Finnish words with English clues">
+  <img src="docs/images/pairs.png" height="380" alt="Pair up: a board of words and meanings to match">
+</p>
+
+| Game | What you do |
+|---|---|
+| **Pair up** | Match words and meanings against the clock |
+| **True or false** | Decide whether a meaning fits a word, by tapping or swiping |
+| **Falling leaves** | Type each word's meaning before its leaf lands |
+| **Long or short?** | Listen and pick the spelling with the right long and short sounds (Finnish only) |
+| **Listen and spell** | Put the letters of a spoken word in order |
+| **Word builder** | Join two words into a compound, such as *jää* + *kaappi* = *jääkaappi* |
+| **Crossword** | Solve a small crossword made from words you know |
+
+Games favour difficult and due words. They earn points and keep your streak going, but never change when a word is due. A word you miss twice joins your difficult words.
+
+**Your garden** grows a plant for every word you've learned. Plants get bigger as you review on time and droop when a review is due.
+
+<p align="center">
+  <img src="docs/images/garden.png" width="640" alt="The garden, with a bed of flowers for each level and a few drooping plants that need a review">
 </p>
 
 ## Run it

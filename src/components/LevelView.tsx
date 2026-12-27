@@ -43,7 +43,7 @@ export default function LevelView({ courseId, levelId }: { courseId: string; lev
     <Page
       nav={
         <a className="btn ghost small" href={`#/c/${courseId}`}>
-          <Back /> {course.name}
+          <Back /> <span>{course.name}</span>
         </a>
       }
     >

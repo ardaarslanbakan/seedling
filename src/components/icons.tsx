@@ -98,3 +98,45 @@ export const Download = (p: P) => (
     <path d="M12 4v12M7 11l5 5 5-5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" />
   </svg>
 );
+export const Pairs = (p: P) => (
+  <svg {...base} {...p}>
+    <rect x="3" y="4" width="8" height="6" rx="2" fill="currentColor" fillOpacity=".15" />
+    <rect x="13" y="14" width="8" height="6" rx="2" fill="currentColor" fillOpacity=".15" />
+    <path d="M7 10v3a4 4 0 0 0 4 4h2" />
+  </svg>
+);
+export const Wave = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="M3 10v4M7 7v10M11 10v4M15 4v16M19 8v8" />
+  </svg>
+);
+export const Balance = (p: P) => (
+  <svg {...base} {...p}>
+    <rect x="4" y="4" width="16" height="16" rx="4" fill="currentColor" fillOpacity=".12" />
+    <path d="M8 12.5l3 3 5-6.5" />
+  </svg>
+);
+export const Leaf = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15z" fill="currentColor" fillOpacity=".15" />
+    <path d="M5 19 14 10" />
+  </svg>
+);
+export const Letters = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="M3 17 7 7l4 10M4.4 13.5h5.2M15 7v10M15 12h2.5a2.5 2.5 0 0 1 0 5H15M15 7h2a2.5 2.5 0 0 1 0 5" />
+  </svg>
+);
+export const Blocks = (p: P) => (
+  <svg {...base} {...p}>
+    <rect x="3" y="8" width="8" height="8" rx="2" fill="currentColor" fillOpacity=".15" />
+    <rect x="13" y="8" width="8" height="8" rx="2" />
+    <path d="M11 12h2" />
+  </svg>
+);
+export const Grid = (p: P) => (
+  <svg {...base} {...p}>
+    <rect x="3" y="9" width="18" height="6" rx="1.5" fill="currentColor" fillOpacity=".15" />
+    <path d="M9 3v18M15 3v18M9 3h6M9 21h6" />
+  </svg>
+);

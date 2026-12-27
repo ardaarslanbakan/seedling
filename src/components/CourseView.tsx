@@ -5,9 +5,10 @@ import { countItems, go, useCourseData, useNow } from '../hooks';
 import { formatDue } from '../srs';
 import { LANGS, loadVoices, pickVoice, speak, voicesFor } from '../audio';
 import { Page } from './Layout';
+import { GamesTab } from './GameView';
 import { Alert, Back, Bolt, Download, Drop, Edit, Plant, Speaker, Trash, Upload } from './icons';
 
-export default function CourseView({ courseId, tab }: { courseId: string; tab: 'levels' | 'settings' }) {
+export default function CourseView({ courseId, tab }: { courseId: string; tab: 'levels' | 'games' | 'settings' }) {
   const course = useLiveQuery(() => db.courses.get(courseId), [courseId]);
   const data = useCourseData(courseId);
   const now = useNow();
@@ -85,15 +86,23 @@ export default function CourseView({ courseId, tab }: { courseId: string; tab: '
             <button className={`tab ${tab === 'levels' ? 'active' : ''}`} onClick={() => go(`c/${course.id}`)}>
               Levels
             </button>
+            <button className={`tab ${tab === 'games' ? 'active' : ''}`} onClick={() => go(`c/${course.id}/games`)}>
+              Games
+            </button>
             <button className={`tab ${tab === 'settings' ? 'active' : ''}`} onClick={() => go(`c/${course.id}/settings`)}>
               Settings
             </button>
             <div className="spacer" />
             <a className="btn small" href={`#/c/${course.id}/edit`}>
-              <Edit /> Edit words
+              <Edit />
+              <span>
+                Edit<span className="hide-sm"> words</span>
+              </span>
             </a>
           </div>
-          {tab === 'levels' ? <Levels course={course} data={data} now={now} /> : <CourseSettings course={course} data={data} />}
+          {tab === 'levels' && <Levels course={course} data={data} now={now} />}
+          {tab === 'games' && <GamesTab course={course} data={data} />}
+          {tab === 'settings' && <CourseSettings course={course} data={data} />}
         </div>
       </div>
     </Page>
